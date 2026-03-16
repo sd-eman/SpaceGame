@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SpaceGame (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SpaceGame (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
